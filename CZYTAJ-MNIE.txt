@@ -1,0 +1,20 @@
+SLOTS: THE GAME - jak odpalic bez Node.js
+
+=== OPCJA 1: NATYCHMIAST (bez niczego) ===
+Rozpakuj folder i dwuklik na  GRAJ.bat
+Gra otworzy sie we wlasnym oknie (bez paska przegladarki), zapis dziala.
+Potrzebny tylko Edge/Chrome (Edge jest w kazdym Windows 10/11).
+Mozesz zrobic skrot do GRAJ.bat na pulpit.
+
+=== OPCJA 2: PRAWDZIWY JEDEN PLIK .EXE (jak normalna gra) ===
+Exe buduje sie w chmurze GitHub - u siebie nie instalujesz nic:
+ 1. Zaloz darmowe konto na github.com
+ 2. Nowe repozytorium (New repository) -> "uploading an existing file"
+    i wrzuc CALA zawartosc folderu (z folderem .github!)
+ 3. Zakladka "Actions" -> "Zbuduj EXE" -> poczekaj ok. 3-5 min na zielony ptaszek
+ 4. Wejdz w ten przebieg -> na dole "Artifacts" -> pobierz Slots-The-Game-exe
+ 5. W zipie jest "Slots The Game 1.0.0.exe" - jeden plik, kopiuj gdzie chcesz.
+
+(Stare uruchom-gre.bat i zbuduj-exe.bat nadal dzialaja, ale wymagaja Node.js.)
+
+Sterowanie: mysz, spacja = losowanie, F11 = pelny ekran (wersja exe: Shift+F11).
